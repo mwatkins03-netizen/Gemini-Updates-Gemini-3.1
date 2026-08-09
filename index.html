@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quick-reference guide for Gemini EDU usage limits and features 2026.">
+    <title>Gemini EDU Usage Guide 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+        }
+        .tab-active {
+            border-bottom: 3px solid #1a73e8;
+            color: #1a73e8;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade { animation: fadeIn 0.4s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+    <header class="gradient-bg text-white py-12 px-6 text-center shadow-lg">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block bg-blue-400/30 px-4 py-1 rounded-full text-sm font-semibold mb-4 border border-blue-200/20">
+                <i class="fas fa-user-shield mr-2"></i> Enterprise Privacy Enabled
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Gemini for Education</h1>
+            <p class="text-lg opacity-90 max-w-2xl mx-auto">Your quick-reference guide for usage limits and features on the Education Fundamentals (Basic) plan.</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 -mt-8 pb-20">
+        <nav class="glass-card rounded-xl shadow-md p-2 mb-8 flex justify-center space-x-4">
+            <button onclick="switchTab('gemini')" id="tab-gemini" class="px-6 py-3 font-semibold transition-all tab-active">
+                <i class="fas fa-comment-dots mr-2"></i>Gemini Chat
+            </button>
+            <button onclick="switchTab('notebook')" id="tab-notebook" class="px-6 py-3 font-semibold text-slate-500 hover:text-blue-600 transition-all">
+                <i class="fas fa-book-open mr-2"></i>NotebookLM
+            </button>
+        </nav>
+
+        <section id="content-gemini" class="space-y-8 animate-fade">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="glass-card p-6 rounded-2xl shadow-sm border-t-4 border-blue-500">
+                    <div class="text-blue-600 text-sm font-bold uppercase mb-2">Thinking Mode</div>
+                    <div class="text-3xl font-bold">300 <span class="text-lg font-normal text-slate-400">/ day</span></div>
+                    <p class="text-xs text-slate-500 mt-2">Deep reasoning prompts with prioritised access.</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-sm border-t-4 border-amber-500">
+                    <div class="text-amber-600 text-sm font-bold uppercase mb-2">Pro Model</div>
+                    <div class="text-3xl font-bold">25 <span class="text-lg font-normal text-slate-400">/ 4 hours</span></div>
+                    <p class="text-xs text-slate-500 mt-2">Complex tasks & advanced reasoning capacity.</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-sm border-t-4 border-purple-500">
+                    <div class="text-purple-600 text-sm font-bold uppercase mb-2">Deep Research</div>
+                    <div class="text-3xl font-bold">5 <span class="text-lg font-normal text-slate-400">/ month</span></div>
+                    <p class="text-xs text-slate-500 mt-2">Automated agentic report sessions.</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-sm border-t-4 border-green-500">
+                    <div class="text-green-600 text-sm font-bold uppercase mb-2">Context Window</div>
+                    <div class="text-3xl font-bold">32k – 1M <span class="text-lg font-normal text-slate-400">Tokens</span></div>
+                    <p class="text-xs text-slate-500 mt-2">Up to 1,500 pages depending on selected model.</p>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl overflow-hidden shadow-sm">
+                <div class="bg-slate-100 p-4 border-b border-slate-200 flex items-center">
+                    <i class="fas fa-info-circle text-blue-500 mr-2"></i>
+                    <span class="font-semibold text-slate-700">Detailed Media & Chat Specs</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-slate-50 border-b border-slate-200">
+                            <tr>
+                                <th class="p-4 text-sm font-semibold text-slate-600 uppercase tracking-wider">Category</th>
+                                <th class="p-4 text-sm font-semibold text-slate-600 uppercase tracking-wider">Feature</th>
+                                <th class="p-4 text-sm font-semibold text-slate-600 uppercase tracking-wider">Limit</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr>
+                                <td class="p-4 text-sm font-medium">Text Generation</td>
+                                <td class="p-4 text-sm text-slate-600">Fast Model (Gemini 3 Flash)</td>
+                                <td class="p-4 text-sm text-blue-600 font-semibold">General Access / High Volume</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-sm font-medium">Visuals</td>
+                                <td class="p-4 text-sm text-slate-600">Image Gen (Nano Banana 2)</td>
+                                <td class="p-4 text-sm">20 per day</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-sm font-medium">Audio</td>
+                                <td class="p-4 text-sm text-slate-600">Music Gen (Lyria 3)</td>
+                                <td class="p-4 text-sm">10 tracks per day (30s)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-sm font-medium">File Uploads</td>
+                                <td class="p-4 text-sm text-slate-600">Max Files per Prompt</td>
+                                <td class="p-4 text-sm">10 files (100MB each)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="content-notebook" class="hidden space-y-8 animate-fade">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <article class="glass-card p-8 rounded-2xl shadow-sm border-l-8 border-orange-400">
+                    <h3 class="text-xl font-bold mb-4 text-slate-800"><i class="fas fa-folder-open mr-2 text-orange-500"></i>Library Capacity</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center pb-2 border-b border-slate-100">
+                            <span class="text-slate-600">Total Notebooks</span>
+                            <span class="font-bold text-slate-800">100</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2 border-b border-slate-100">
+                            <span class="text-slate-600">Sources per Notebook</span>
+                            <span class="font-bold text-slate-800">50</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="text-slate-600">Max Words per Source</span>
+                            <span class="font-bold text-slate-800">500,000</span>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="glass-card p-8 rounded-2xl shadow-sm border-l-8 border-indigo-400">
+                    <h3 class="text-xl font-bold mb-4 text-slate-800"><i class="fas fa-bolt mr-2 text-indigo-500"></i>Daily Study Tools</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center pb-2 border-b border-slate-100">
+                            <span class="text-slate-600">Notebook Chat Queries</span>
+                            <span class="font-bold text-slate-800">50 / day</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2 border-b border-slate-100">
+                            <span class="text-slate-600">Audio Overviews (Podcast)</span>
+                            <span class="font-bold text-slate-800">3 / day</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="text-slate-600">Video Overviews</span>
+                            <span class="font-bold text-slate-800">1 / day</span>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="bg-blue-50 border border-blue-100 rounded-2xl p-6 flex items-start">
+                <div class="bg-blue-600 text-white p-3 rounded-lg mr-4 shrink-0 shadow-sm">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-blue-900">Pro Research Tip</h4>
+                    <p class="text-sm text-blue-800 leading-relaxed mt-1">If you hit your <strong>Deep Research</strong> limit, use your <strong>300 daily Thinking prompts</strong> in the main Gemini chat to manually analyze documents.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="mt-12 text-center text-slate-400 text-sm border-t border-slate-200 pt-8">
+            <p><i class="fas fa-lock mr-2"></i> All data under the Basic EDU plan is shielded by Enterprise Privacy agreements.</p>
+            <p class="mt-2 font-medium">&copy; 2026 Academic AI Reference Guide</p>
+        </footer>
+    </main>
+
+    <script>
+        function switchTab(tab) {
+            const geminiBtn = document.getElementById('tab-gemini');
+            const notebookBtn = document.getElementById('tab-notebook');
+            const geminiContent = document.getElementById('content-gemini');
+            const notebookContent = document.getElementById('content-notebook');
+
+            if (tab === 'gemini') {
+                geminiBtn.classList.add('tab-active');
+                geminiBtn.classList.remove('text-slate-500');
+                notebookBtn.classList.remove('tab-active');
+                notebookBtn.classList.add('text-slate-500');
+                geminiContent.classList.remove('hidden');
+                notebookContent.classList.add('hidden');
+            } else {
+                notebookBtn.classList.add('tab-active');
+                notebookBtn.classList.remove('text-slate-500');
+                geminiBtn.classList.remove('tab-active');
+                geminiBtn.classList.add('text-slate-500');
+                notebookContent.classList.remove('hidden');
+                geminiContent.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
